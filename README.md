@@ -11,17 +11,17 @@ I enjoy turning ideas into functional interfaces, writing clean and maintainable
 
 
 ## 💻 Technical Skills
-### Languages
+## Languages
 #### HTML5
 #### CSS3
 #### JavaScript (ES6+)
 
-### Frameworks & Libraries
+## Frameworks & Libraries
 #### React.js
 #### Bootstrap
 #### Tailwind CSS
 
-### Tools & Technologies
+## Tools & Technologies
 #### Git & GitHub
 #### Visual Studio Code
 #### Postman
