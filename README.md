@@ -12,31 +12,31 @@ I enjoy turning ideas into functional interfaces, writing clean and maintainable
 
 ## 💻 Technical Skills
 ### Languages
-HTML5
-CSS3
-JavaScript (ES6+)
+#### HTML5
+#### CSS3
+#### JavaScript (ES6+)
 
 ### Frameworks & Libraries
-React.js
-Bootstrap
-Tailwind CSS
+#### React.js
+#### Bootstrap
+#### Tailwind CSS
 
 ### Tools & Technologies
-Git & GitHub
-Visual Studio Code
-Postman
-REST APIs
+#### Git & GitHub
+#### Visual Studio Code
+#### Postman
+#### REST APIs
 
-# 🚀 What I'm Working On
+## 🚀 What I'm Working On
 Building real-world projects using React.js.
 Improving my front-end development and problem-solving skills.
 Exploring modern web development practices.
 Creating responsive and reusable UI components.
 
-# 📌 Featured Projects
+## 📌 Featured Projects
 Check out my repositories to explore my projects, experiments, and ongoing development journey.
 
-# 📫 Let's Connect!
+## 📫 Let's Connect!
 - Email: tasneemsaid02@gmail.com
 - LinkedIn: [Tasneem Said](https://www.linkedin.com/in/tasneem-said/)
 
